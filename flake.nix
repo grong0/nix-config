@@ -37,8 +37,9 @@
 		firefox-nightly.url = "github:nix-community/flake-firefox-nightly";
 		firefox-nightly.inputs.nixpkgs.follows = "nixpkgs";
 
-		zen-browser.url = "github:youwen5/zen-browser-flake";
+		zen-browser.url = "github:0xc000022070/zen-browser-flake";
 		zen-browser.inputs.nixpkgs.follows = "nixpkgs-unstable";
+		# zen-browser.home-manager.follows = "home-manager";
 
 		dw-proton.url = "github:imaviso/dwproton-flake";
 		# nix-proton-cachyos.url = "github:kimjongbing/nix-proton-cachyos";
