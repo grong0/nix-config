@@ -106,6 +106,7 @@
 				azdavis.millet
 				james-yu.latex-workshop
 				streetsidesoftware.code-spell-checker
+				mshr-h.veriloghdl
 
 				# Keil Studio Pack
 				redhat.vscode-yaml

@@ -4,4 +4,5 @@
 { pkgs, ... }:
 {
 	winboat = pkgs.callPackage ./winboat {};
+	fastx-client = pkgs.callPackage ./fastx-client {};
 }
