@@ -16,6 +16,8 @@
 
 		# You can also split up your configuration and import pieces of it here:
 		# ./nvim.nix
+
+		inputs.zen-browser.homeModules.beta
 	] ++ (with outputs.homeManagerModules.apps; [
 		alacritty
 		hyprland
@@ -254,7 +256,6 @@
 			asio
 		] ++ [
 			# inputs.firefox-nightly.packages.${pkgs.stdenv.hostPlatform.system}.firefox-nightly-bin
-			inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
 		];
 
 		# Home Manager is pretty good at managing dotfiles. The primary way to manage
@@ -350,6 +351,11 @@
 			};
 			init.defaultBranch = "main";
 		};
+	};
+
+	programs.zen-browser = {
+		enable = true;
+		setAsDefaultBrowser = true;
 	};
 
 	xdg.mimeApps = {
